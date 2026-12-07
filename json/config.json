@@ -1,7 +1,7 @@
 {
     "nombreCurso": "Competencias Digitales",
     "preset": "MiPresetCyan",
-    "defaultThemeId": "typora",
+    "defaultThemeId": "typora-dark",
     "mostrarLigadurasFuentes": true,
     "devMode": false,
     "permitirCodigoFuente": true,
@@ -16,22 +16,6 @@
             }
         ]
     },
-    "themes": [
-        {
-            "id": "github-light",
-            "name": "Claro",
-            "baseMode": "light",
-            "markdownThemeFile": "github-markdown-light.css",
-            "highlightThemeFile": "github.css"
-        },
-        {
-            "id": "typora",
-            "name": "Oscuro",
-            "baseMode": "dark",
-            "markdownThemeFile": "github-markdown-darky.css",
-            "highlightThemeFile": "base16/dracula.css"
-        }
-    ],
     "enlacesExternos": {
         "texto": "Aquí se mostrarán todos los enlaces externos que usaremos durante el curso, tales como ejercicios, calendarios, plataforma educativa, plataforma de mensajería, etc.",
         "enlaces": [
